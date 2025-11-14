@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+}
+
+.full-width-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.full-width-image {
+    width: 100%;
+    height: auto;
+}
+
+.padding-5 {
+    padding: 5%;
+}
+
+.margin-top-7 {
+    margin-top: 7%;
+}
+
+.padding-10 {
+    padding: 10%;
+}
+
+.padding-11 {
+    padding: 11%;
+}
+
+.gradient-section {
+    margin-top: -5%;
+    background: linear-gradient(99deg, #000000 20%, #1c2337 39%, #000000 55%);
+}
